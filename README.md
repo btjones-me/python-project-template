@@ -24,7 +24,7 @@ Cruft allows you to update projects when the template changes:
 pip install cruft
 
 # Create new project
-cruft create /Users/bjones/repos/python-project-template
+cruft create https://github.com/btjones-me/python-project-template
 
 # Later, update when template improves
 cd your-project
@@ -37,7 +37,7 @@ cruft update
 pip install cookiecutter
 
 # Generate new project
-cookiecutter /Users/bjones/repos/python-project-template
+cookiecutter https://github.com/btjones-me/python-project-template
 ```
 
 ### Setup
